@@ -1,5 +1,5 @@
 <!-- Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6A5ACD,100:00BFFF&height=200&section=header&text=Hey%20There!%20I'm%20Adebayo%20👋&fontSize=35&fontColor=fff&animation=twinkling&fontAlignY=35" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6A5ACD,100:00BFFF&height=200&section=header&text=Hey%20There!%20I'm%20Adebayo%20👨‍💻&fontSize=35&fontColor=fff&animation=twinkling&fontAlignY=35" />
 
 <h3 align="center">💻 Software Developer | 🌐 Web2 & Web3 Enthusiast | ⚡ Tech Explorer</h3>
 
